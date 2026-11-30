@@ -1,0 +1,3 @@
+# No third-party dependencies — Python 3.9+ standard library only.
+# This file exists so the project follows the usual convention; there is
+# nothing to install. Run the tests with: python -m unittest discover -s tests
